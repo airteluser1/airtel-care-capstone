@@ -1,0 +1,4 @@
+model,cv_f1_mean,cv_f1_std,cv_roc_auc_mean,test_f1,test_roc_auc
+logistic_regression,0.5178,0.0547,0.8681,0.4854,0.8588
+dt_shallow,0.421,0.0549,0.7985,0.3673,0.7332
+dt_deep,0.4217,0.0588,0.6656,0.4361,0.6736

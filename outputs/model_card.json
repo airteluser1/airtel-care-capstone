@@ -1,0 +1,33 @@
+{
+  "primary_model": "logistic_regression",
+  "dataset_rows": 2388,
+  "train_rows": 1910,
+  "test_rows": 478,
+  "features_used": [
+    "line",
+    "contract",
+    "tenure_months",
+    "monthly_charges_inr",
+    "support_calls_30d",
+    "autopay",
+    "tickets_90d",
+    "avg_resolution_hours",
+    "high_priority_tickets",
+    "usage_change_pct",
+    "usage_3m_avg_gb"
+  ],
+  "excluded_leakage_columns": [
+    "cancellation_reason",
+    "retention_offer_declined"
+  ],
+  "test_metrics": {
+    "model": "logistic_regression",
+    "split": "test",
+    "accuracy": 0.8891,
+    "precision": 0.6757,
+    "recall": 0.3788,
+    "f1": 0.4854,
+    "roc_auc": 0.8588
+  },
+  "notes": "Trained on SQL q09 features; imputed missing values inside sklearn Pipeline."
+}

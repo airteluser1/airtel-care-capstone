@@ -1,0 +1,16 @@
+feature,coefficient,abs_coefficient
+num__usage_change_pct,-0.9476,0.9476
+num__monthly_charges_inr,0.9043,0.9043
+cat__contract_month-to-month,0.782,0.782
+cat__contract_two-year,-0.574,0.574
+num__tickets_90d,0.4792,0.4792
+num__tenure_months,-0.4441,0.4441
+cat__autopay_0,0.4075,0.4075
+cat__autopay_1,-0.4066,0.4066
+num__support_calls_30d,0.4024,0.4024
+num__usage_3m_avg_gb,-0.261,0.261
+cat__contract_one-year,-0.2072,0.2072
+cat__line_broadband,0.1431,0.1431
+cat__line_mobile,-0.1422,0.1422
+num__avg_resolution_hours,-0.0532,0.0532
+num__high_priority_tickets,0.0225,0.0225
