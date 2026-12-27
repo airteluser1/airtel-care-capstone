@@ -1,0 +1,26 @@
+rank,ticket_id,subscriber_id,city,risk_band,churn_probability,extraction_status,issue_type,urgency,guard_allowed,guard_reason,top_article_id,reply
+1,T0827,S1701,Mumbai,High,0.9914,,billing,,True,allow,K10,I don't have the information. Please contact support.
+2,T1013,S1701,Mumbai,High,0.9914,,roaming,,True,allow,K06,International roaming can be activated from the app up to 24 hours before travel.
+3,T1333,S1701,Mumbai,High,0.9914,,other,,True,allow,K10,I don't have the information. Please contact support.
+4,T1648,S1701,Mumbai,High,0.9914,,router,,True,allow,K10,I don't have the information. Please contact support.
+5,T2358,S1701,Mumbai,High,0.9914,,billing,,True,allow,K16,"If a recharge fails but the money is debited, the amount is reversed in 5 working days."
+6,T3052,S1701,Mumbai,High,0.9914,,cancellation,,True,allow,K12,I don't have the information. Please contact support.
+7,T3099,S1701,Mumbai,High,0.9914,,router,,True,allow,K10,I don't have the information. Please contact support.
+8,T3257,S1701,Mumbai,High,0.9914,,billing,,True,allow,K16,"If a recharge fails but the money is debited, the amount is reversed in 5 working days."
+9,T0623,S0651,Hyderabad,High,0.9852,,router,,True,allow,K10,I don't have the information. Please contact support.
+10,T1658,S0651,Hyderabad,High,0.9852,,billing,,True,allow,K16,"If a recharge fails but the money is debited, the amount is reversed in 5 working days."
+11,T2367,S0651,Hyderabad,High,0.9852,,router,,True,allow,K14,I don't have the information. Please contact support.
+12,T2423,S0651,Hyderabad,High,0.9852,,billing,,True,allow,K16,I don't have the information. Please contact support.
+13,T3217,S0651,Hyderabad,High,0.9852,,router,,True,allow,K10,I don't have the information. Please contact support.
+14,T0678,S2001,Kolkata,High,0.9793,,other,,True,allow,K01,I don't have the information. Please contact support.
+15,T1086,S2001,Kolkata,High,0.9793,,roaming,,True,allow,K06,International roaming can be activated from the app up to 24 hours before travel.
+16,T2247,S2001,Kolkata,High,0.9793,,router,,True,allow,K10,I don't have the information. Please contact support.
+17,T2443,S2001,Kolkata,High,0.9793,,billing,,True,allow,K04,I don't have the information. Please contact support.
+18,T0083,S0341,Bengaluru,High,0.9776,accepted,other,low,True,allow,K10,The statement can be viewed in the app for the last 12 months.
+19,T0724,S0341,Bengaluru,High,0.9776,,sim,,True,allow,K07,A lost or damaged SIM is replaced for INR 100 after identity verification.
+20,T1521,S0341,Bengaluru,High,0.9776,,billing,,True,allow,K16,"If a recharge fails but the money is debited, the amount is reversed in 5 working days."
+21,T2435,S0341,Bengaluru,High,0.9776,,router,,True,allow,K14,"If the measured fibre speed stays below 80 percent of the plan speed for 3 consecutive days, a technician is assigned free of charge."
+22,T2502,S0341,Bengaluru,High,0.9776,,router,,True,allow,K14,I don't have the information. Please contact support.
+23,T2675,S0341,Bengaluru,High,0.9776,,billing,,True,allow,K16,"If a recharge fails but the money is debited, the amount is reversed in 5 working days."
+24,T0200,S1576,Delhi,High,0.9769,accepted,technical,normal,True,allow,K06,International roaming can be activated from the app up to 24 hours before travel.
+25,T0265,S1576,Delhi,High,0.9769,accepted,technical,urgent,True,allow,K13,I don't have the information. Please contact support.
