@@ -59,17 +59,22 @@ E-3. Simple input checks (outputs/guard_summary.json, 14/14 passed) block blank,
 
 E-4. outputs/priority_queue.csv puts high-risk churn customers together with extraction and guard checks (25 in queue, 25 high risk, 0 blocked in outputs/priority_queue_summary.json).
 
-#,Part / Decision,Chosen,Rejected,Measured metric & file,Cost of choice
-1,Ingestion retries,Retry + dedup,Stop on first error,outputs/ingest_report.json,19s wait in test
-2,Charge fill,Plan middle value,Overall avg/median,outputs/imputation_experiment.csv,Needs plan data
-3,Big query tool,Analytics/SQL,Plain row scan,outputs/engine_comparison.csv,Extra setup
-4,Combining lists,UNION ALL / UNION,Quick merge,outputs/sql_q05_set_operations.csv,Keeps vs drops dupes
-5,Slow-ticket flag,Fence rule,No filter,outputs/outliers.csv,Extra vs missed checks
-6,Leak check,Drop late columns,Keep all columns,outputs/leakage_scan.csv,Lower test score
-7,Model choice,Steady CV model,Overfit trees,outputs/model_comparison.csv,Trade-offs in speed/fit
-8,Imbalance fix,Weighted / SMOTE,No fix,outputs/imbalance_comparison.csv,More false calls
-9,Call cut-off,Money-based cut,Blind cut,outputs/churn_scores_summary.json,Fewer calls if costly
-10,Retry limit,2 tries,1 or 3 tries,outputs/extraction_tradeoff.csv,Extra calls / 7 fails
+## Trade-off ledger
+
+## Trade-off ledger
+
+| # | Part / Decision | Chosen | Rejected | Measured metric & file | Cost of choice |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Ingestion retries | Retry + dedup | Stop on first error | `outputs/ingest_report.json` | 19s wait in test |
+| 2 | Charge fill | Plan middle value | Overall avg/median | `outputs/imputation_experiment.csv` | Needs plan data |
+| 3 | Big query tool | Analytics/SQL | Plain row scan | `outputs/engine_comparison.csv` | Extra setup |
+| 4 | Combining lists | `UNION ALL` / `UNION` | Quick merge | `outputs/sql_q05_set_operations.csv` | Keeps vs drops dupes |
+| 5 | Slow-ticket flag | Fence rule | No filter | `outputs/outliers.csv` | Extra vs missed checks |
+| 6 | Leak check | Drop late columns | Keep all columns | `outputs/leakage_scan.csv` | Lower test score |
+| 7 | Model choice | Steady CV model | Overfit trees | `outputs/model_comparison.csv` | Trade-offs in speed/fit |
+| 8 | Imbalance fix | Weighted / SMOTE | No fix | `outputs/imbalance_comparison.csv` | More false calls |
+| 9 | Call cut-off | Money-based cut | Blind cut | `outputs/churn_scores_summary.json` | Fewer calls if costly |
+| 10 | Retry limit | 2 tries | 1 or 3 tries | `outputs/extraction_tradeoff.csv` | Extra calls / 7 fails |
 
 Decision memo
 This repo has a complete offline Airtel Care pipeline from raw data cleaning to churn scoring and a priority call list. Every number in README.md comes from scripts that write files into outputs/ using INR.
